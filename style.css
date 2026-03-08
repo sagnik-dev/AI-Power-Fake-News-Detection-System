@@ -1,0 +1,202 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    padding: 0;
+    background: #0b0b0b;
+    font-family: "Inter", sans-serif;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* BEAUTIFUL BLUR + GLOW BACKGROUND (GLOBAL) */
+body::before {
+    content: "";
+    position: fixed;
+    top: -200px;
+    left: -200px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, #0066ff55, #00000000);
+    filter: blur(130px);
+    z-index: -1;
+    animation: move1 12s infinite alternate ease-in-out;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    bottom: -200px;
+    right: -200px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, #8a2be255, #00000000);
+    filter: blur(130px);
+    z-index: -1;
+    animation: move2 14s infinite alternate ease-in-out;
+}
+
+@keyframes move1 {
+    0% { transform: translate(0,0); }
+    100% { transform: translate(120px,120px); }
+}
+
+@keyframes move2 {
+    0% { transform: translate(0,0); }
+    100% { transform: translate(-120px,-120px); }
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background: rgba(20,20,20,0.5);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* NAV LINKS */
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.2s;
+}
+.nav-links a:hover {
+    color: #fff;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+.hero-title {
+    font-size: 50px;
+    font-weight: 800;
+}
+.hero-subtitle {
+    font-size: 20px;
+    opacity: 0.85;
+    margin-top: 15px;
+}
+
+/* SECTIONS (BLUR CARD BACKGROUND) */
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+.section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* GLASS EFFECT BOX */
+.glass-box,
+.detector-box,
+.feature-card {
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px;
+    padding: 25px;
+}
+
+/* FEATURES */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature-card h3 {
+    font-size: 20px;
+}
+.feature-card p {
+    opacity: 0.85;
+}
+
+/* HOW IT WORKS */
+.steps {
+    max-width: 800px;
+    margin: auto;
+    text-align: left;
+    font-size: 18px;
+}
+
+/* DETECTOR BOX */
+.detector-box textarea {
+    width: 100%;
+    height: 170px;
+    background: rgba(0,0,0,0.6);
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 15px;
+    color: #fff;
+    resize: none;
+}
+
+.btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    background: #007bff;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+}
+.btn:hover {
+    background: #0066dd;
+}
+
+/* LOADER */
+.loader {
+    width: 22px;
+    height: 22px;
+    border: 3px solid #fff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin .7s linear infinite;
+}
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* RESULT */
+.result {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 12px;
+}
+.hidden { display: none; }
+#prediction { font-size: 22px; font-weight: 700; }
+#reason { opacity: 0.85; font-size: 16px; }
+
+/* ABOUT */
+.about-text {
+    max-width: 750px;
+    margin: 14px auto;
+    font-size: 18px;
+    opacity: 0.88;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 60px;
+    padding: 25px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    border-top: 1px solid #222;
+}

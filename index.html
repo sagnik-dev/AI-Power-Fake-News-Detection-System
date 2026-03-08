@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AI Fake News Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Sagniks AI</div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#how">How It Works</a>
+            <a href="#detector">Detector Tool</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1 class="hero-title">AI-Powered Fake News Detection</h1>
+        <p class="hero-subtitle">
+            Detect misinformation, verify claims, and analyze news credibility using Google Gemini AI.
+        </p>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+        <h2>Core Features</h2>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>🔎 AI Classification</h3>
+                <p>Identifies whether the information is REAL or FAKE using advanced language understanding.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📊 Confidence Score</h3>
+                <p>Each result includes a confidence level (0–100%) so users understand the reliability.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⚠️ Risk Level</h3>
+                <p>Detects the risk impact of misinformation (Low, Medium, High).</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🧠 Enterprise-AI Prompting</h3>
+                <p>System uses a structured JSON output and enterprise-grade AI instructions.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🌐 Works in Browser</h3>
+                <p>No backend required. Everything runs directly in the browser using Gemini API.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⚡ Fast Response</h3>
+                <p>Powered by Gemini-2.0-Flash model for instant predictions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section">
+        <h2>How It Works</h2>
+
+        <ul class="steps">
+            <li>Paste any news text or claim in the detector.</li>
+            <li>The system sends it securely to Google Gemini AI.</li>
+            <li>AI evaluates credibility, context, logic, and factual consistency.</li>
+            <li>Returns REAL/FAKE, confidence %, risk level, and explanation.</li>
+        </ul>
+    </section>
+
+    <!-- DETECTOR TOOL -->
+    <section id="detector" class="section">
+        <h2>Fake News Detector Tool</h2>
+
+        <div class="detector-box">
+            <textarea id="newsText" placeholder="Paste news content here..."></textarea>
+
+            <button class="btn" onclick="checkNews()">
+                <span id="btnText">Analyze News</span>
+                <div id="loader" class="loader"></div>
+            </button>
+
+            <div id="resultBox" class="result hidden">
+                <h3>Analysis Result</h3>
+                <p id="prediction"></p>
+                <pre id="reason"></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About This Project</h2>
+
+        <p class="about-text">
+            TruthGuard AI is a browser-based Fake News Detection system that uses the
+            <strong>Google Gemini 2.0 Flash</strong> model to classify information as REAL or FAKE.
+            This project demonstrates cutting-edge prompt engineering, AI safety alignment,
+            and JSON-controlled outputs without requiring a backend server.
+        </p>
+
+        <p class="about-text">
+            Designed for developers, students, researchers, and journalists who want
+            quick AI-powered credibility assessments.
+        </p>
+    </section>
+
+    <!-- DISCLAIMER -->
+    <section class="section footer-note">
+        <p>
+            ⚠️ <strong>Disclaimer:</strong> This tool should not be used as the sole source
+            of truth. Always verify information using credible news sources.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 TruthGuard AI — Built with Google Gemini API</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
